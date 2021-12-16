@@ -12,8 +12,9 @@ In order to access add item & change stock the user must be logged in
 ![](https://i.imgur.com/5cVlPQw.png)
 Login
 Here the user may log in the info is
-Username: Admin
-Password: admin
+
+### Username: Admin
+### Password: admin
 
 Logging in will allow the user to add items and edit them
 # I Added this in as an extra as it can make more sense to have the add item and change item behind a login
