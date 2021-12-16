@@ -20,3 +20,7 @@ Logging in will allow the user to add items and edit them
 Add Item
 If the user isn't logged in they will get this screen (Same for change stock)
 ![](https://i.imgur.com/nvQbAnX.png)
+Here the user may add a item 
+![](https://i.imgur.com/xT8d9q2.png)
+Here the stock can be changed either deleted or updated
+![](https://i.imgur.com/Ug4wO3b.png)
