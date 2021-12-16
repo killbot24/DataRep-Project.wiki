@@ -16,6 +16,7 @@ Username: Admin
 Password: admin
 
 Logging in will allow the user to add items and edit them
+# I Added this in as an extra as it can make more sense to have the add item and change item behind a login
 
 Add Item
 If the user isn't logged in they will get this screen (Same for change stock)
