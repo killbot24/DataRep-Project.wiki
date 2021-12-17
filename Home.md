@@ -1,4 +1,7 @@
-Welcome to the DataRep-Project wiki!
+So for my data rep project, i built a store app that allows the user to buy 1 item when not logged in. If they login on the login page it will allow them to add Items as well and change stock.
+
+On the home page if no items appear there isn't anything in stock. and need to have stock added in change stock
+
 ![](https://i.imgur.com/2ey3tbtl.png)
 
 
